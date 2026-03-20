@@ -1,7 +1,7 @@
-package com.kumar.orbix
+package com.kumar.orbix.ui.main
 
-import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
+import androidx.appcompat.app.AppCompatActivity
 
 class MainActivity : AppCompatActivity() {
 
@@ -10,5 +10,7 @@ class MainActivity : AppCompatActivity() {
 
         val glView = MyGLView(this)
         setContentView(glView)
+
+
     }
 }

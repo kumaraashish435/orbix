@@ -1,4 +1,4 @@
-package com.kumar.orbix
+package com.kumar.orbix.ui.main
 
 import android.content.Context
 import android.opengl.GLSurfaceView

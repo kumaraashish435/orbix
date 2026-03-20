@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">Orbix</string>
+    <string name="textview_text">editText</string>
+    <string name="edittext_hint">Enter Name</string>
+    <string name="button_text">Button</string>
+
+
 </resources>
