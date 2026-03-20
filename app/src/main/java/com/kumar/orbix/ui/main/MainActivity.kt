@@ -11,6 +11,5 @@ class MainActivity : AppCompatActivity() {
         val glView = MyGLView(this)
         setContentView(glView)
 
-
     }
 }

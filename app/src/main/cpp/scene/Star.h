@@ -1,14 +1,14 @@
-//
-// Created by kumar on 20/03/26.
-//
-
-#ifndef ORBIX_STAR_H
-#define ORBIX_STAR_H
-
+#pragma once
+#include <vector>
+#include <GLES3/gl3.h>
 
 class Star {
+public:
+    Star();
+    void init();
+    void draw(GLint positionLoc);
 
+private:
+    std::vector<float> vertices;
+    GLuint VBO = 0;
 };
-
-
-#endif //ORBIX_STAR_H
